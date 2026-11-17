@@ -85,4 +85,10 @@ export const GUIDES = [
     summary:
       'Break-even units are fixed costs divided by the contribution margin (price minus variable cost per unit) — break-even is not profit, profit starts only above that point.',
   },
+  {
+    href: '/guides/what-will-my-business-loan-payment-be/',
+    title: 'What will my business loan payment be — and how much loan can I afford?',
+    summary:
+      'The monthly payment depends on loan amount, interest rate, and term — a longer term lowers the monthly payment but raises total interest. Affordability is judged as the payment as a share of average monthly revenue or cash flow.',
+  },
 ];
