@@ -91,4 +91,10 @@ export const GUIDES = [
     summary:
       'The monthly payment depends on loan amount, interest rate, and term — a longer term lowers the monthly payment but raises total interest. Affordability is judged as the payment as a share of average monthly revenue or cash flow.',
   },
+  {
+    href: '/guides/how-much-gain-do-i-need-to-recover-from-a-loss/',
+    title: 'How much gain do I need to recover from a loss?',
+    summary:
+      'A 20% loss needs a 25% gain and a 50% loss needs a 100% gain — the required gain is loss ÷ (1 − loss), because the gain is earned on the smaller amount left after the loss.',
+  },
 ];
