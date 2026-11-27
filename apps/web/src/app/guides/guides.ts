@@ -97,4 +97,10 @@ export const GUIDES = [
     summary:
       'A 20% loss needs a 25% gain and a 50% loss needs a 100% gain — the required gain is loss ÷ (1 − loss), because the gain is earned on the smaller amount left after the loss.',
   },
+  {
+    href: '/guides/is-automation-cheaper-than-hiring/',
+    title: 'Is automation cheaper than hiring? How to compare the cost',
+    summary:
+      'Compare the fully loaded cost of a hire with the cost of automation for the same workload — hours saved valued at a realistic hourly rate, not zero.',
+  },
 ];
