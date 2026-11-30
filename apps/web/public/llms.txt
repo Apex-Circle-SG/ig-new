@@ -1,0 +1,28 @@
+# InsightGinie
+
+> InsightGinie is a free, no-sign-up personal finance site. Its calculators are built on real US Census income data (Census CPS ASEC PINC-11 2024, US individuals, before-tax, age 15+, including no income and losses). Results are shown in income bands, never as a single invented percentile. The site also has a tools library, a learning hub of articles, and free guides on income, salary, budgeting, debt, and remote work.
+
+## Calculators
+
+- [Calculators hub](https://insightginie.com/calculators/): Free personal finance calculators, including income percentile, salary, paycheck, tax, budgeting, debt payoff, savings, and retirement calculators.
+- [Income percentile calculator](https://insightginie.com/calculators/): See where an income sits in the US distribution, in bands: under $25k 37.1%, under $50k 59.3%, under $75k 74.7%, under $100k 83.3%, $250k+ 2.5%, median band $37,500-$39,999.
+- [Expanded calculators](https://insightginie.com/calculators/expanded/): 88 expanded calculators covering income, salary, tax, budgeting, debt, loans, credit, saving, investing, and growth.
+
+## Library
+
+- [Tools library](https://insightginie.com/library/): 782 free tools across 13 topics, including finance, AI, business, research, and security.
+- [AI learning hub](https://insightginie.com/library/?tools=Artificial%20intelligence): 663 learning articles across 13 topics, including artificial intelligence, business and management, research methods, and finance.
+
+## Guides
+
+- [Guides](https://insightginie.com/guides/): Free guides on income, salary, budgeting, debt, and remote work, including how much gain is needed to recover from a loss, whether automation is cheaper than hiring, what a good salary is, and what before-tax income means.
+
+## About the data
+
+- [Methodology](https://insightginie.com/methodology/): How the Census income data is sourced and how the calculators work.
+- [About](https://insightginie.com/about/): About InsightGinie.
+- [Contact](https://insightginie.com/contact/): Contact InsightGinie.
+
+## Optional
+
+- [Sitemap](https://insightginie.com/sitemap-index.xml): Full sitemap index for the site.
