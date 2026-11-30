@@ -5409,5 +5409,12 @@
     "category": "Suite",
     "subcategory": "Tool",
     "url": "https://whattheai.tech"
+  },
+  {
+    "id": "Security-161",
+    "title": "Map",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://shadowbroker.dev/"
   }
 ]
