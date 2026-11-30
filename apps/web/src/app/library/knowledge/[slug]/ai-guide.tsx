@@ -203,7 +203,7 @@ export function AiGuide({
       <header className={styles.hero}>
         <div>
           <p className={styles.kicker}>
-            {hub ? 'INSIGHTGINIE LEARNING HUB' : `AI LIBRARY · ${article.group.toUpperCase()}`}
+            {hub ? 'INSIGHTGINIE LEARNING HUB' : `${article.topic.toUpperCase()} · ${article.group.toUpperCase()}`}
           </p>
           <h1>
             {article.title}
