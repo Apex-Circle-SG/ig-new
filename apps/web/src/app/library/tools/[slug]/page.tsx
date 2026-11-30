@@ -1,7 +1,8 @@
 // Detail pages for every library tool: /library/tools/<slug>/ — one static page per tool, generated from tools.json.
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { getLibraryTools, toolSlug, toolName } from '../../../../lib/library';
+import { getLibraryTools } from '../../../../lib/library';
+import { toolSlug, toolName } from '../../../../lib/library/tool-slugs';
 import type { LibraryTool } from '../../../../lib/library';
 import descriptions from '../../../../lib/library/tool-descriptions.json';
 import styles from '../../library.module.css';
