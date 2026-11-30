@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import type { LibraryTool } from '../../lib/library';
+import { toolSlug } from '../../lib/library';
 import styles from './library.module.css';
 
 export function LibraryDirectory({ tools, initialCategory }: { tools: LibraryTool[]; initialCategory?: string }) {
@@ -29,7 +30,7 @@ export function LibraryDirectory({ tools, initialCategory }: { tools: LibraryToo
       )}
       <p className={styles.count} aria-live="polite">{filtered.length} {filtered.length === 1 ? 'resource' : 'resources'}</p>
       <div className={styles.grid}>
-        {filtered.slice(0, shown).map((tool) => <a className={styles.card} key={tool.id} href={tool.url} target="_blank" rel="noopener noreferrer"><span>{tool.title}</span><span className={styles.domain}>{tool.url.replace(/^https?:\/\//i, '')}</span></a>)}
+        {filtered.slice(0, shown).map((tool) => <a className={styles.card} key={tool.id} href={tool.url.startsWith('http') ? `/library/tools/${toolSlug(tool)}/` : tool.url}><span>{tool.title}</span><span className={styles.domain}>{tool.url.replace(/^https?:\/\//i, '')}</span></a>)}
       </div>
       {filtered.length === 0 && <p className={styles.empty}>No resources found. Try another search or topic.</p>}
       {shown < filtered.length && <button className={styles.more} onClick={() => setShown(shown + 24)}>Show more tools</button>}
