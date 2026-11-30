@@ -5,7 +5,7 @@ import methods from '../../../opportunities/data/methods.json';
 import { discoveryHubs } from './discovery-hubs';
 import libraryKnowledge from './library/knowledge.json';
 import libraryTools from './library/tools.json';
-import { toolSlug, toolName } from './library';
+import { toolSlug, toolName } from './library/tool-slugs';
 import { casinoLabs } from './casino/catalogue';
 
 import { DEAL_TOOLS } from '@insightginie/calculators/deals';
