@@ -28,6 +28,7 @@ export type KnowledgeArticle = (typeof knowledge)[number];
 export async function getKnowledgeArticles(): Promise<KnowledgeArticle[]> {
   return knowledge;
 }
+// Slug helpers for the library tool detail pages (/library/tools/[slug]/).
 const PATH_HOSTS = new Set(['github.com', 'gitlab.com', 'bitbucket.org', 'sourceforge.net', 'codeberg.org']);
 const TWO_PART_TLDS = new Set(['co', 'com', 'org', 'net', 'gov', 'ac', 'edu']);
 
