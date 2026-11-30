@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import type { LibraryTool } from '../../lib/library';
-import { toolSlug } from '../../lib/library';
+import { toolSlug } from '../../lib/library/tool-slugs';
 import styles from './library.module.css';
 
 export function LibraryDirectory({ tools, initialCategory }: { tools: LibraryTool[]; initialCategory?: string }) {
