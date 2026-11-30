@@ -145,7 +145,7 @@ export function CollectionGuide({ article, articles, referenceId }: { article: K
   return <article className={`shell ${styles.page}`}>
     <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/library/">Library</Link>{ancestors.map((ancestor) => <span key={ancestor.slug}><span aria-hidden="true"> / </span><Link href={guidePath(ancestor.slug)}>{ancestor.title}</Link></span>)}<span aria-hidden="true">/</span><span aria-current="page">{article.title}</span></nav>
     <header className={styles.hero}>
-      <p className={styles.eyebrow}>{isRitual ? `FREEMASONRY · READING ${chapterIndex + 1} OF ${chapters.length}` : isChapter ? `THE ART OF WAR · CHAPTER ${chapterIndex + 1} OF 13` : collection ? 'A CONNECTED KNOWLEDGE COLLECTION' : article.group}</p>
+      <p className={styles.eyebrow}>{isRitual ? `FREEMASONRY · READING ${chapterIndex + 1} OF ${chapters.length}` : isChapter ? `THE ART OF WAR · CHAPTER ${chapterIndex + 1} OF 13` : collection ? `${article.topic} · ${article.group}` : `${article.topic} · ${article.group}`}</p>
       <h1>{article.title}</h1><p className={styles.summary}>{article.summary}</p>
       {guide?.takeaway && <p className={styles.takeaway}><strong>Key takeaway</strong>{guide.takeaway}</p>}
       {collection && <p className={styles.meta}>{selected.length} {isGateway ? 'subject collections' : 'guides and reading indexes'} · {groups.length} {groups.length === 1 ? 'section' : 'sections'} · detailed notes and visual explanations</p>}
