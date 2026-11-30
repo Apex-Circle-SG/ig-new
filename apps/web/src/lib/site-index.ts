@@ -4,6 +4,8 @@ import { getPublishedContent } from './content';
 import methods from '../../../opportunities/data/methods.json';
 import { discoveryHubs } from './discovery-hubs';
 import libraryKnowledge from './library/knowledge.json';
+import libraryTools from './library/tools.json';
+import { toolSlug, toolName } from './library';
 import { casinoLabs } from './casino/catalogue';
 
 import { DEAL_TOOLS } from '@insightginie/calculators/deals';
@@ -94,14 +96,21 @@ export function getSiteEntries() {
     title: article.title,
     lastModified: undefined,
   }));
-  return [...pages, ...content, ...guides, ...knowledgeGuides];
+  const toolPages = libraryTools.map((tool) => ({
+    path: `/library/tools/${toolSlug(tool)}/`,
+    url: canonical(`/library/tools/${toolSlug(tool)}/`),
+    title: toolName(tool),
+    lastModified: undefined,
+  }));
+  return [...pages, ...content, ...guides, ...knowledgeGuides, ...toolPages];
 }
 export function sitemapGroup(path: string) {
   return path.startsWith('/calculators/') || path.startsWith('/tools/') || path.startsWith('/calc/')
     ? 'tools'
     : path.startsWith('/insights/') ||
         path.startsWith('/research/') ||
-        path.startsWith('/library/knowledge/')
+        path.startsWith('/library/knowledge/') ||
+        path.startsWith('/library/tools/')
       ? 'content'
       : 'site';
 }
