@@ -18,11 +18,11 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://insightginie.com'),
   title: {
-    default: 'InsightGinie — Discover remote work and creative ways to earn',
+    default: 'InsightGinie — Free finance calculators on real US Census data',
     template: '%s | InsightGinie',
   },
   description:
-    'Discover remote jobs, flexible contracts, creative earning methods and original business experiments. Explore practical next steps, eligibility and original sources.',
+    'Free, no-sign-up personal finance calculators built on real US Census income data. See where an income sits in the US distribution, in bands.',
   alternates: {
     canonical: '/',
     types: { 'application/rss+xml': 'https://insightginie.com/feed.xml' },
