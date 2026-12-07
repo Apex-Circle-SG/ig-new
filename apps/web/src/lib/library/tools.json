@@ -5416,5 +5416,33 @@
     "category": "Security",
     "subcategory": "OSINT",
     "url": "https://shadowbroker.dev/"
+  },
+  {
+    "id": "Skill-17",
+    "title": "Apple Design",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/dickwu/apple-design-skill"
+  },
+  {
+    "id": "Skill-18",
+    "title": "Humanizer",
+    "category": "Skill",
+    "subcategory": "Improvement",
+    "url": "https://github.com/blader/humanizer"
+  },
+  {
+    "id": "Skill-19",
+    "title": "Remotion Video",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/haidrrrry/claude-remotion-skill"
+  },
+  {
+    "id": "Skill-20",
+    "title": "Marketing Skills",
+    "category": "Skill",
+    "subcategory": "Suite",
+    "url": "https://github.com/coreyhaines31/marketingskills"
   }
 ]
