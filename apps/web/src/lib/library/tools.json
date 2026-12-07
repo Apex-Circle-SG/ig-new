@@ -5444,5 +5444,82 @@
     "category": "Skill",
     "subcategory": "Suite",
     "url": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+    "id": "Skill-21",
+    "title": "Superpowers",
+    "category": "Skill",
+    "subcategory": "Suite",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "id": "Skill-22",
+    "title": "Anthropic Skills",
+    "category": "Skill",
+    "subcategory": "Suite",
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "id": "Skill-23",
+    "title": "Taste",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+    "id": "Skill-24",
+    "title": "Impeccable",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "id": "Skill-25",
+    "title": "Archify",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/tt-a1i/archify"
+  },
+  {
+    "id": "Skill-26",
+    "title": "Security Audit",
+    "category": "Skill",
+    "subcategory": "Improvement",
+    "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "id": "Skill-27",
+    "title": "Last 30 Days",
+    "category": "Skill",
+    "subcategory": "Improvement",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "id": "Skill-28",
+    "title": "Hallmark",
+    "category": "Skill",
+    "subcategory": "Graphical",
+    "url": "https://github.com/nutlope/hallmark"
+  },
+  {
+    "id": "Skill-29",
+    "title": "Game Studios",
+    "category": "Skill",
+    "subcategory": "Suite",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
+  },
+  {
+    "id": "Skill-30",
+    "title": "Claude Mem",
+    "category": "Skill",
+    "subcategory": "Improvement",
+    "url": "https://github.com/thedotmack/claude-mem"
+  },
+  {
+    "id": "Skill-31",
+    "title": "SkillSpector",
+    "category": "Skill",
+    "subcategory": "Improvement",
+    "url": "https://github.com/NVIDIA/SkillSpector"
   }
 ]
