@@ -103,4 +103,10 @@ export const GUIDES = [
     summary:
       'Compare the fully loaded cost of a hire with the cost of automation for the same workload — hours saved valued at a realistic hourly rate, not zero.',
   },
+  {
+    href: '/guides/what-percentile-is-100000-a-year/',
+    title: 'What percentile is $100,000 a year in the US?',
+    summary:
+      'At the start of the wide $100,000–$149,999 band — at least 83% earn less — the published band, not a pinpoint percentile.',
+  },
 ];
