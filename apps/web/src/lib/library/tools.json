@@ -5521,5 +5521,47 @@
     "category": "Skill",
     "subcategory": "Improvement",
     "url": "https://github.com/NVIDIA/SkillSpector"
+  },
+  {
+    "id": "Security-162",
+    "title": "Anubis",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://github.com/techaroHQ/anubis"
+  },
+  {
+    "id": "Security-163",
+    "title": "CrowdSec",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://github.com/crowdsecurity/crowdsec"
+  },
+  {
+    "id": "Security-164",
+    "title": "HAProxy",
+    "category": "Security",
+    "subcategory": "Network",
+    "url": "https://github.com/haproxy/haproxy"
+  },
+  {
+    "id": "Security-165",
+    "title": "CoreRuleSet",
+    "category": "Security",
+    "subcategory": "OWASP",
+    "url": "https://github.com/coreruleset/coreruleset"
+  },
+  {
+    "id": "Security-166",
+    "title": "Beelzebub",
+    "category": "Security",
+    "subcategory": "Honeypot",
+    "url": "https://github.com/beelzebub-labs/beelzebub"
+  },
+  {
+    "id": "Security-167",
+    "title": "Canarytokens",
+    "category": "Security",
+    "subcategory": "Honeypot",
+    "url": "https://github.com/thinkst/canarytokens"
   }
 ]
