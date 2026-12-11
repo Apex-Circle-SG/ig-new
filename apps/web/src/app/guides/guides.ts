@@ -109,4 +109,10 @@ export const GUIDES = [
     summary:
       'At the start of the wide $100,000–$149,999 band — at least 83% earn less — the published band, not a pinpoint percentile.',
   },
+  {
+    href: '/guides/is-50000-a-good-salary/',
+    title: 'Is $50,000 a good salary in the US?',
+    summary:
+      'About 59–62% of US individuals earn less than $50,000 — above the median band, but a position in the distribution, not a verdict on whether it feels good.',
+  },
 ];
