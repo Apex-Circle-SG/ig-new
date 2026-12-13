@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatIncomePutsYouInTheTop10Percent() {
   return (
     <GuideArticle
+      description={"On the Census individual-income basis, the top 10% threshold falls somewhere inside the wide $100,000–$149,999 band (83.32%–91.91% cumulative) — the table alone cannot give a single threshold figure."}
+      canonical={"/guides/what-income-puts-you-in-the-top-10-percent/"}
       title="What income puts you in the top 10% in the US?"
       answer={<>
         <strong>Answer first:</strong> Somewhere in the $100,000–$149,999 band — and
