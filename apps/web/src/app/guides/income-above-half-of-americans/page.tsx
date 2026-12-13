@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function IncomeAboveHalf() {
   return (
     <GuideArticle
+      description={"To be above half of all US individuals, your before-tax individual income needs to be above the median band of $37,500–$39,999 — inside the band, the table cannot say exactly, from Census CPS ASEC PINC-11 2024."}
+      canonical={"/guides/income-above-half-of-americans/"}
       title="How much do you need to earn to be above half of all Americans?"
       answer={<>
         <strong>Answer first:</strong> Above $39,999 — that is, above the top of the
