@@ -5605,5 +5605,33 @@
     "category": "Security",
     "subcategory": "Phishing",
     "url": "https://fraud-gpt.org/"
+  },
+  {
+    "id": "Security-174",
+    "title": "Palantir Gotham",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://www.palantir.com/platforms/gotham/"
+  },
+  {
+    "id": "Security-175",
+    "title": "Caldera",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://caldera.apache.org/"
+  },
+  {
+    "id": "Security-176",
+    "title": "Cobalt Strike",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://cobaltstrike.com/"
+  },
+  {
+    "id": "Security-177",
+    "title": "Magnet Forensics",
+    "category": "Security",
+    "subcategory": "DFIR",
+    "url": "https://www.magnetforensics.com/"
   }
 ]
