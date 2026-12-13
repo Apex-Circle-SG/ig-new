@@ -65,6 +65,15 @@ const names: Record<string, string> = {
   '/guides/what-is-the-average-salary-in-america/': 'What is the average salary in America?',
   '/guides/household-vs-individual-income/':
     'Household income vs. individual income: why the two figures differ',
+  '/guides/is-75000-a-good-salary/': 'Is $75,000 a good salary in the US?',
+  '/guides/what-income-puts-you-in-the-top-10-percent/': 'What income puts you in the top 10% in the US?',
+  '/guides/how-long-will-my-cash-last/': 'How long will my cash last? How to calculate cash runway as a freelancer',
+  '/guides/how-many-sales-do-i-need-to-break-even/': 'How many sales do I need to break even?',
+  '/guides/what-will-my-business-loan-payment-be/': 'What will my business loan payment be — and how much loan can I afford?',
+  '/guides/how-much-gain-do-i-need-to-recover-from-a-loss/': 'How much gain do I need to recover from a loss?',
+  '/guides/is-automation-cheaper-than-hiring/': 'Is automation cheaper than hiring? How to compare the cost',
+  '/guides/what-percentile-is-100000-a-year/': 'What percentile is $100,000 a year in the US?',
+  '/guides/is-50000-a-good-salary/': 'Is $50,000 a good salary in the US?',
   ...Object.fromEntries(FINANCE_TOOLS.map((tool) => [`/tools/${tool.id}/`, tool.title])),
 };
 export function getSiteEntries() {
