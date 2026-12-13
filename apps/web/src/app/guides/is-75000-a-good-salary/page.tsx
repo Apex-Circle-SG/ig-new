@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function Is75000AGoodSalary() {
   return (
     <GuideArticle
+      description={"On the US Census individual-income basis, about 75–76% of people earn less than $75,000, so $75,000 is around the top quarter — but whether it feels good depends on costs, not on the income table alone."}
+      canonical={"/guides/is-75000-a-good-salary/"}
       title="Is $75,000 a good salary in the US?"
       answer={<>
         <strong>Answer first:</strong> On the Census individual-income basis,
