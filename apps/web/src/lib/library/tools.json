@@ -5563,5 +5563,47 @@
     "category": "Security",
     "subcategory": "Honeypot",
     "url": "https://github.com/thinkst/canarytokens"
+  },
+  {
+    "id": "Security-168",
+    "title": "PentestGPT",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://pentestgpt.com/"
+  },
+  {
+    "id": "Security-169",
+    "title": "GeoSpy",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://geospy.ai/"
+  },
+  {
+    "id": "Security-170",
+    "title": "WormGPT",
+    "category": "Security",
+    "subcategory": "Phishing",
+    "url": "https://wormgpt.net/"
+  },
+  {
+    "id": "Security-171",
+    "title": "XBOW",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://xbow.com/"
+  },
+  {
+    "id": "Security-172",
+    "title": "PimEyes",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://pimeyes.com/"
+  },
+  {
+    "id": "Security-173",
+    "title": "FraudGPT",
+    "category": "Security",
+    "subcategory": "Phishing",
+    "url": "https://fraud-gpt.org/"
   }
 ]
