@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function HowManySalesDoINeedToBreakEven() {
   return (
     <GuideArticle
+      description={"Break-even units are your total fixed costs divided by the contribution margin (selling price minus variable cost per unit). Run your own figures in the free break-even calculator — no sign-up, calculation in your browser."}
+      canonical={"/guides/how-many-sales-do-i-need-to-break-even/"}
       title="How many sales do I need to break even?"
       answer={<>
         <strong>Answer first:</strong> Break-even units = total fixed costs ÷
