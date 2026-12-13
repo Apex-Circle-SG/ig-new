@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function MedianIncomeRange() {
   return (
     <GuideArticle
+      description={"The median US individual income falls in the $37,500–$39,999 band because Census publishes grouped income bands, not individual incomes — so the exact middle income cannot be read off the table."}
+      canonical={"/guides/why-median-income-is-a-range/"}
       title="Why is the median US income a range, $37,500–$39,999?"
       answer={<>
         <strong>Answer first:</strong> Because the Census publishes income in bands, not
