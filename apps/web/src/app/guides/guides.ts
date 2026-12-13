@@ -4,6 +4,10 @@
  * Every new guide page MUST add one entry here (same commit as the page),
  * otherwise the page is live by direct URL but orphaned from the index —
  * which is what happened to the two guides pushed on 31 Oct 2026.
+ * Also add the guide's path to PUBLIC_INDEXABLE_PATHS in
+ * packages/seo/src/routes.ts (same commit), otherwise the guide is live
+ * but missing from the sitemap — which is what happened to the nine
+ * guides added after Nov 2026.
  * Summaries are band ranges only, never a pinpoint percentile.
  */
 export const GUIDES = [
