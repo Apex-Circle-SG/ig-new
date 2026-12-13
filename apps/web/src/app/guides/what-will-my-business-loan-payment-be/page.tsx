@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatWillMyBusinessLoanPaymentBe() {
   return (
     <GuideArticle
+      description={"A business loan payment depends on three inputs only: loan amount, interest rate, and term. A longer term lowers the monthly payment but raises total interest. Run your own figures in the free business loan payment calculator — no sign-up, calculation in your browser."}
+      canonical={"/guides/what-will-my-business-loan-payment-be/"}
       title="What will my business loan payment be — and how much loan can I afford?"
       answer={<>
         <strong>Answer first:</strong> The monthly payment depends on three
