@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatIsTheAverageSalaryInAmerica() {
   return (
     <GuideArticle
+      description={"“Average” can mean mean, median, individual, household, or full-time-only — and those figures differ. On the Census individual-income basis, the median falls in the $37,500–$39,999 band."}
+      canonical={"/guides/what-is-the-average-salary-in-america/"}
       title="What is the average salary in America?"
       answer={<>
         <strong>Answer first:</strong> It depends on which “average” you mean, so start
