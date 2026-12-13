@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function BeforeTaxIncomeMeans() {
   return (
     <GuideArticle
+      description={"Before-tax income is the income before tax is taken out. InsightGinie’s US income comparison uses before-tax individual income from Census CPS ASEC PINC-11 2024 — here is what that includes, and what it does not."}
+      canonical={"/guides/what-before-tax-income-means/"}
       title="What does before-tax income mean?"
       answer={<>
         <strong>Answer first:</strong> Before-tax income is your income before any tax is
