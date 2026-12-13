@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function HouseholdVsIndividualIncome() {
   return (
     <GuideArticle
+      description={"Household income adds up everyone in a home, while the Census individual-income table counts one person at a time. Comparing a household figure with individual bands overstates the position."}
+      canonical={"/guides/household-vs-individual-income/"}
       title="Household income vs. individual income: why the two figures differ"
       answer={
         <>
