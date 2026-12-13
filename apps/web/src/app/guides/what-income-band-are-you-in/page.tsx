@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatIncomeBandAreYouIn() {
   return (
     <GuideArticle
+      description={"Four concept-only questions that point you to a US income band to check in the free calculator. No income amount is asked, and no pinpoint percentile is claimed."}
+      canonical={"/guides/what-income-band-are-you-in/"}
       title="What income band are you in?"
       intro="A 4-question check, not a precise ranking."
       answer={<>
