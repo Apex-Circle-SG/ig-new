@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function HowLongWillMyCashLast() {
   return (
     <GuideArticle
+      description={"Cash runway in months is the cash you can spend today divided by your average monthly net burn. Run your own figures in the free cash runway calculator — no sign-up, calculation in your browser."}
+      canonical={"/guides/how-long-will-my-cash-last/"}
       title="How long will my cash last? How to calculate cash runway as a freelancer"
       answer={<>
         <strong>Answer first:</strong> Runway in months = cash you can actually
