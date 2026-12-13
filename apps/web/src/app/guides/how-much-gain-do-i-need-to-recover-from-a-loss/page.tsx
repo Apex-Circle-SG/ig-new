@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function HowMuchGainDoINeedToRecoverFromALoss() {
   return (
     <GuideArticle
+      description={"A 20% loss needs a 25% gain, and a 50% loss needs a 100% gain. The required gain is the loss divided by what is left — loss ÷ (1 − loss). Run your own drawdown in the free drawdown recovery calculator — no sign-up, calculation in your browser."}
+      canonical={"/guides/how-much-gain-do-i-need-to-recover-from-a-loss/"}
       title="How much gain do I need to recover from a loss?"
       answer={<>
         <strong>Answer first:</strong> Required gain = loss ÷ (1 − loss). A
