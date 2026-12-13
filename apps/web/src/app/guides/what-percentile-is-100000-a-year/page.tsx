@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatPercentileIs100000AYear() {
   return (
     <GuideArticle
+      description={"On the US Census individual-income basis, $100,000 sits at the start of the wide $100,000–$149,999 band — at least 83% earn less. InsightGinie reports the published band, not a pinpoint percentile."}
+      canonical={"/guides/what-percentile-is-100000-a-year/"}
       title="What percentile is $100,000 a year in the US?"
       answer={<>
         <strong>Answer first:</strong> On the Census individual-income basis, $100,000 sits
