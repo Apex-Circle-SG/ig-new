@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function WhatPercentileIs60000AYear() {
   return (
     <GuideArticle
+      description={"On the US Census individual-income basis, $60,000 sits above the median band and above the under-$50,000 mark, but below the under-$75,000 mark. InsightGinie reports the published band, not a pinpoint percentile."}
+      canonical={"/guides/what-percentile-is-60000-a-year/"}
       title="What percentile is $60,000 a year in the US?"
       answer={<>
         <strong>Answer first:</strong> On the Census individual-income basis, $60,000 is
