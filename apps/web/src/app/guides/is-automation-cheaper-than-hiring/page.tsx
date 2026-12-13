@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function IsAutomationCheaperThanHiring() {
   return (
     <GuideArticle
+      description={"Compare the fully loaded cost of a hire with the cost of automation for the same workload: salary plus benefits, overhead, and management time against tool subscription, setup, and supervision time. Run your own figures in the free cost-of-automation calculator — no sign-up, calculation in your browser."}
+      canonical={"/guides/is-automation-cheaper-than-hiring/"}
       title="Is automation cheaper than hiring? How to compare the cost"
       answer={<>
         <strong>Answer first:</strong> Compare the fully loaded cost of the
