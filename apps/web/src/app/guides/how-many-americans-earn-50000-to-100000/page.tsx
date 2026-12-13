@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function Earn50000To100000() {
   return (
     <GuideArticle
+      description={"About 24.0% of US individuals earn between $50,000 and $100,000 a year — the arithmetic is 83.3% under $100,000 minus 59.3% under $50,000, from Census CPS ASEC PINC-11 2024."}
+      canonical={"/guides/how-many-americans-earn-50000-to-100000/"}
       title="How many Americans earn between $50,000 and $100,000 a year?"
       answer={<>
         <strong>Answer first:</strong> About 24.0% — roughly one in four US individuals.
