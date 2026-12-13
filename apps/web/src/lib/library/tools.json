@@ -5633,5 +5633,19 @@
     "category": "Security",
     "subcategory": "DFIR",
     "url": "https://www.magnetforensics.com/"
+  },
+  {
+    "id": "Security-178",
+    "title": "GHunt",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://github.com/mxrch/GHunt"
+  },
+  {
+    "id": "Security-179",
+    "title": "SpiderFoot",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://spiderfoot.xyz/"
   }
 ]
