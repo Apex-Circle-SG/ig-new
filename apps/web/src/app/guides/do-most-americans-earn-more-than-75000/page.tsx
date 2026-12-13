@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 export default function MostEarnMoreThan75000() {
   return (
     <GuideArticle
+      description={"No — 74.7% of US individuals earn under $75,000 a year, so about one in four earns $75,000 or more, from Census CPS ASEC PINC-11 2024."}
+      canonical={"/guides/do-most-americans-earn-more-than-75000/"}
       title="Do most Americans earn more than $75,000 a year?"
       answer={<>
         <strong>Answer first:</strong> No. 74.7% of US individuals earn under $75,000 a
