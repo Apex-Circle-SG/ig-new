@@ -119,4 +119,10 @@ export const GUIDES = [
     summary:
       'About 59–62% of US individuals earn less than $50,000 — above the median band, but a position in the distribution, not a verdict on whether it feels good.',
   },
+  {
+    href: '/guides/how-much-emergency-fund-do-i-need/',
+    title: 'How much emergency fund do I need?',
+    summary:
+      'Your fund target is essential monthly spending times the months of cover you want — 3 months is a common starting point, 6 months for a single income or irregular work.',
+  },
 ];
