@@ -125,4 +125,10 @@ export const GUIDES = [
     summary:
       'Your fund target is essential monthly spending times the months of cover you want — 3 months is a common starting point, 6 months for a single income or irregular work.',
   },
+  {
+    href: '/guides/how-much-should-i-save-each-month/',
+    title: 'How much should I save each month?',
+    summary:
+      'A common starting point is the 50/30/20 split — 50% needs, 30% wants, 20% saving and debt payoff on after-tax pay — then adjust the saving share to your own goal and timeline.',
+  },
 ];
