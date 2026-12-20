@@ -5647,5 +5647,82 @@
     "category": "Security",
     "subcategory": "OSINT",
     "url": "https://spiderfoot.xyz/"
+  },
+  {
+    "id": "Security-180",
+    "title": "ADS-B",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://adsb.lol/"
+  },
+  {
+    "id": "Security-181",
+    "title": "Broadcastify",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://broadcastify.com/"
+  },
+  {
+    "id": "Security-182",
+    "title": "WiGLE",
+    "category": "Security",
+    "subcategory": "Recon",
+    "url": "https://wigle.net/"
+  },
+  {
+    "id": "Security-183",
+    "title": "Overpass Turbo",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://overpass-turbo.eu/"
+  },
+  {
+    "id": "Security-184",
+    "title": "TinEye",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://tineye.com/"
+  },
+  {
+    "id": "Security-185",
+    "title": "Jimpl",
+    "category": "Security",
+    "subcategory": "DFIR",
+    "url": "https://jimpl.com/"
+  },
+  {
+    "id": "Security-186",
+    "title": "Forensically",
+    "category": "Security",
+    "subcategory": "DFIR",
+    "url": "https://29a.ch/photo-forensics"
+  },
+  {
+    "id": "Security-187",
+    "title": "Wayback Machine",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://web.archive.org/"
+  },
+  {
+    "id": "Security-188",
+    "title": "urlscan.io",
+    "category": "Security",
+    "subcategory": "Recon",
+    "url": "https://urlscan.io/"
+  },
+  {
+    "id": "Security-189",
+    "title": "Blacklight",
+    "category": "Security",
+    "subcategory": "Audit",
+    "url": "https://themarkup.org/blacklight"
+  },
+  {
+    "id": "Security-190",
+    "title": "GrayHatWarfare",
+    "category": "Security",
+    "subcategory": "Recon",
+    "url": "https://grayhatwarfare.com/"
   }
 ]
