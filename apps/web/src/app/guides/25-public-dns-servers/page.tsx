@@ -45,7 +45,7 @@ export default function PublicDnsServers() {
       title="25 public DNS servers"
       answer={<>
         <strong>Answer first:</strong> This page lists 25 free public DNS
-        resolvers with each provider's primary IPv4 address and what it does:
+        resolvers with the primary IPv4 address of each provider and what it does:
         unfiltered speed, malware blocking, ad and tracker filtering, or no
         logging. Your resolver sees every domain you look up, so the choice is
         worth making deliberately rather than leaving the default your network
@@ -54,9 +54,9 @@ export default function PublicDnsServers() {
     >
       <h2>The 25 servers</h2>
       <p>
-        Each row shows the provider's primary IPv4 address. Most providers
-        publish a second address as well, so check the provider's own
-        documentation before putting an address in a router.
+        Each row shows the primary IPv4 address of each provider. Most providers
+        publish a second address as well, so check the provider documentation
+        before putting an address in a router.
       </p>
       <table>
         <thead>
@@ -105,7 +105,7 @@ export default function PublicDnsServers() {
       <h3>Are these addresses permanent?</h3>
       <p>
         Not necessarily. Providers can change addresses, retire a tier, or
-        change what a tier filters. Verify the address on the provider's own
+        change what a tier filters. Verify the address in the provider
         documentation before committing it to a router.
       </p>
       <h2>Source and limits</h2>
@@ -115,7 +115,7 @@ export default function PublicDnsServers() {
         same day: CIRA Canadian Shield 149.112.121.20 is the Protected tier
         (malware and phishing protection), and 114DNS 114.114.114.119 is the
         Safe edition (phishing, virus and trojan blocking). Features are the
-        provider's own short labels; they are not independent test results.
+        short labels each provider uses; they are not independent test results.
       </p>
       <p>
         <Link href="/library/?tools=Security">Security tools library</Link>
