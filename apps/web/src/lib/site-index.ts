@@ -74,6 +74,8 @@ const names: Record<string, string> = {
   '/guides/is-automation-cheaper-than-hiring/': 'Is automation cheaper than hiring? How to compare the cost',
   '/guides/what-percentile-is-100000-a-year/': 'What percentile is $100,000 a year in the US?',
   '/guides/is-50000-a-good-salary/': 'Is $50,000 a good salary in the US?',
+  '/guides/how-much-emergency-fund-do-i-need/': 'How much emergency fund do I need?',
+  '/guides/how-much-should-i-save-each-month/': 'How much should I save each month?',
   ...Object.fromEntries(FINANCE_TOOLS.map((tool) => [`/tools/${tool.id}/`, tool.title])),
 };
 export function getSiteEntries() {
