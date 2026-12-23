@@ -88,6 +88,8 @@ export const PUBLIC_INDEXABLE_PATHS = [
   '/guides/is-automation-cheaper-than-hiring/',
   '/guides/what-percentile-is-100000-a-year/',
   '/guides/is-50000-a-good-salary/',
+  '/guides/how-much-emergency-fund-do-i-need/',
+  '/guides/how-much-should-i-save-each-month/',
   '/opportunities/',
   '/opportunities/sources/',
   '/ideas/',
