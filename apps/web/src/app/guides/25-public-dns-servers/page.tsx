@@ -5,7 +5,7 @@ import GuideArticle from '../../../components/guide-article';
 export const metadata: Metadata = {
   title: '25 public DNS servers',
   description:
-    '25 free public DNS resolvers compared: Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9 and 22 more, with each provider's primary IPv4 address and what it filters or protects.',
+    '25 free public DNS resolvers compared: Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9 and 22 more, with the primary IPv4 address of each provider and what it filters or protects.',
   alternates: { canonical: '/guides/25-public-dns-servers/' },
 };
 
