@@ -5,8 +5,6 @@ import { CALCS } from '../lib/expanded-calculators';
 import styles from './finance/finance-tool.module.css';
 import local from '../app/calculators/expanded/expanded-calculators.module.css';
 
-export type SingleCalc = (typeof CALCS)[number];
-
 function formatResult(output: { format?: string }, value: unknown): string {
   if (value === null || value === undefined) return '—';
   if (typeof value === 'string') return value;
@@ -20,7 +18,9 @@ function formatResult(output: { format?: string }, value: unknown): string {
   return value.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
-export default function SingleCalculator({ calc }: { calc: SingleCalc }) {
+export default function SingleCalculator({ calcId }: { calcId: string }) {
+  const calc = CALCS.find((entry) => entry.id === calcId);
+  if (!calc) return null;
   const [values, setValues] = useState<Record<string, number>>(() =>
     Object.fromEntries(calc.inputs.map((input) => [input.key, input.value])),
   );
