@@ -78,6 +78,7 @@ const names: Record<string, string> = {
   '/guides/is-50000-a-good-salary/': 'Is $50,000 a good salary in the US?',
   '/guides/how-much-emergency-fund-do-i-need/': 'How much emergency fund do I need?',
   '/guides/how-much-should-i-save-each-month/': 'How much should I save each month?',
+  '/guides/25-public-dns-servers/': '25 public DNS servers',
   ...Object.fromEntries(FINANCE_TOOLS.map((tool) => [`/tools/${tool.id}/`, tool.title])),
 };
 export function getSiteEntries() {
