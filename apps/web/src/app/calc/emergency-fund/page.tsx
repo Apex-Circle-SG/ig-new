@@ -82,7 +82,7 @@ export default async function Calculator() {
           <span>Free</span>
         </div>
       </div>
-      <SingleCalculator calc={calc} />
+      <SingleCalculator calcId="emergency-fund-calculator" />
       <p>
         <Link href="/calculators/expanded/">All calculators</Link> ·{' '}
         <Link href="/guides/how-much-emergency-fund-do-i-need/">
