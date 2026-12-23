@@ -29,6 +29,8 @@ const names: Record<string, string> = {
   '/calculators/casino/dice/': 'Two-dice probability',
   '/calculators/': 'Calculators — Understand where you stand',
   '/calc/individual-income-percentile/': 'Individual income percentile',
+  '/calc/emergency-fund/': 'Emergency fund calculator',
+  '/calc/salary-to-hourly/': 'Salary to hourly',
   '/insights/': 'Insights',
   '/research/': 'Research and US income data',
   '/ask/': 'Ask Ginie',
