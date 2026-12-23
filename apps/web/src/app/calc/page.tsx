@@ -1,6 +1,6 @@
 import { SiteLink as Link } from '@insightginie/ui';
 import type { Metadata } from 'next';
-import { ArrowUpRight, BarChart3 } from 'lucide-react';
+import { ArrowUpRight, BarChart3, Clock, PiggyBank } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'US Income Calculators',
   description:
@@ -24,6 +24,28 @@ export default function Calculators() {
           <span className="pill available">Available now</span>
           <h2>Individual income percentile</h2>
           <p>Compare your annual income with the US population age 15 and over.</p>
+        </div>
+        <ArrowUpRight />
+      </Link>
+      <Link prefetch={false} href="/calc/emergency-fund/" className="catalog-card">
+        <span className="feature-icon violet">
+          <PiggyBank />
+        </span>
+        <div>
+          <span className="pill available">Available now</span>
+          <h2>Emergency fund calculator</h2>
+          <p>Set an emergency-fund target from your monthly expenses and see how far your savings get you.</p>
+        </div>
+        <ArrowUpRight />
+      </Link>
+      <Link prefetch={false} href="/calc/salary-to-hourly/" className="catalog-card">
+        <span className="feature-icon violet">
+          <Clock />
+        </span>
+        <div>
+          <span className="pill available">Available now</span>
+          <h2>Salary to hourly</h2>
+          <p>Convert an annual salary to an hourly rate, or an hourly rate to an annual salary.</p>
         </div>
         <ArrowUpRight />
       </Link>
