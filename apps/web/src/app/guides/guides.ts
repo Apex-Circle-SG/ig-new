@@ -131,4 +131,10 @@ export const GUIDES = [
     summary:
       'A common starting point is the 50/30/20 split — 50% needs, 30% wants, 20% saving and debt payoff on after-tax pay — then adjust the saving share to your own goal and timeline.',
   },
+  {
+    href: '/guides/25-public-dns-servers/',
+    title: '25 public DNS servers',
+    summary:
+      '25 free public DNS resolvers with their primary IPv4 addresses and what each one does — unfiltered, malware blocking, ad filtering, or no logging.',
+  },
 ];
