@@ -84,7 +84,7 @@ export default async function Calculator() {
           <span>Free</span>
         </div>
       </div>
-      <SingleCalculator calc={calc} />
+      <SingleCalculator calcId="salary-hourly" />
       <p>
         <Link href="/calculators/expanded/">All calculators</Link> ·{' '}
         <Link href="/guides/is-50000-a-good-salary/">Is $50,000 a good salary in the US? →</Link>
