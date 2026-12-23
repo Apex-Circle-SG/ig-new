@@ -41,6 +41,8 @@ export const PUBLIC_INDEXABLE_PATHS = [
   '/calculators/casino/slots/',
   '/calculators/casino/session-lab/',
   '/calc/individual-income-percentile/',
+  '/calc/emergency-fund/',
+  '/calc/salary-to-hourly/',
   '/data/',
   '/data/census-cps/',
   '/data/us-income-distribution/',
