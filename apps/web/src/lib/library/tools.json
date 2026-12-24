@@ -5808,5 +5808,40 @@
     "category": "Security",
     "subcategory": "Protection",
     "url": "https://github.com/wazuh/wazuh"
+  },
+  {
+    "id": "Security-202",
+    "title": "Lynis",
+    "category": "Security",
+    "subcategory": "Audit",
+    "url": "https://github.com/cisofy/lynis"
+  },
+  {
+    "id": "Security-203",
+    "title": "Fail2Ban",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://github.com/fail2ban/fail2ban"
+  },
+  {
+    "id": "Security-204",
+    "title": "Suricata",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://suricata.io/"
+  },
+  {
+    "id": "Security-205",
+    "title": "AppArmor",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://apparmor.net/"
+  },
+  {
+    "id": "Security-206",
+    "title": "SELinux",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://github.com/SELinuxProject/selinux/"
   }
 ]
