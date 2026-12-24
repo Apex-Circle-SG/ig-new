@@ -150,10 +150,10 @@
 
 ## Library
 
-- [Tools library](https://insightginie.com/library/): 826 free tools across 13 topics, including finance, AI, business, research, and security.
+- [Tools library](https://insightginie.com/library/): 828 free tools across 13 topics, including finance, AI, business, research, and security.
 - [AI learning hub](https://insightginie.com/library/?tools=Artificial%20intelligence): 663 learning articles across 13 topics, including artificial intelligence, business and management, research methods, and finance.
 
-### All 826 tools
+### All 828 tools
 
 #### AI
 
