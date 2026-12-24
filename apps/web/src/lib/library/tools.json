@@ -5794,5 +5794,19 @@
     "category": "Security",
     "subcategory": "Recon",
     "url": "https://github.com/az7rb/crt.sh"
+  },
+  {
+    "id": "Security-200",
+    "title": "Gitleaks",
+    "category": "Security",
+    "subcategory": "SAST",
+    "url": "https://github.com/gitleaks/gitleaks"
+  },
+  {
+    "id": "Security-201",
+    "title": "Wazuh",
+    "category": "Security",
+    "subcategory": "Protection",
+    "url": "https://github.com/wazuh/wazuh"
   }
 ]
