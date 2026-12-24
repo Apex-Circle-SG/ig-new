@@ -5731,5 +5731,54 @@
     "category": "Security",
     "subcategory": "Recon",
     "url": "https://grayhatwarfare.com/"
+  },
+  {
+    "id": "Security-191",
+    "title": "SherlockOSINT",
+    "category": "Security",
+    "subcategory": "Lookup",
+    "url": "https://sherlockosint.com/"
+  },
+  {
+    "id": "Security-192",
+    "title": "PhoneInfoga",
+    "category": "Security",
+    "subcategory": "OSINT",
+    "url": "https://phoneinfoga.app/"
+  },
+  {
+    "id": "Security-193",
+    "title": "BBOT",
+    "category": "Security",
+    "subcategory": "Recon",
+    "url": "https://github.com/blacklanternsecurity/bbot"
+  },
+  {
+    "id": "Security-194",
+    "title": "CloudFox",
+    "category": "Security",
+    "subcategory": "Cloud Security",
+    "url": "https://github.com/BishopFox/cloudfox"
+  },
+  {
+    "id": "Security-195",
+    "title": "Evilginx3",
+    "category": "Security",
+    "subcategory": "Phishing",
+    "url": "https://github.com/bjones-saasalerts/evilginx3"
+  },
+  {
+    "id": "Security-196",
+    "title": "Caido",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://www.caido.io/"
+  },
+  {
+    "id": "Security-197",
+    "title": "BloodHound",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://github.com/specterops/bloodhound"
   }
 ]
