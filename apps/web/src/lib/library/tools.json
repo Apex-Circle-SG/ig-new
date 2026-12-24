@@ -5780,5 +5780,19 @@
     "category": "Security",
     "subcategory": "Pentest",
     "url": "https://github.com/specterops/bloodhound"
+  },
+  {
+    "id": "Security-198",
+    "title": "GTFOBins",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://gtfobins.org/"
+  },
+  {
+    "id": "Security-199",
+    "title": "crt.sh",
+    "category": "Security",
+    "subcategory": "Recon",
+    "url": "https://github.com/az7rb/crt.sh"
   }
 ]
