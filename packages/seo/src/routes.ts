@@ -92,6 +92,7 @@ export const PUBLIC_INDEXABLE_PATHS = [
   '/guides/is-50000-a-good-salary/',
   '/guides/how-much-emergency-fund-do-i-need/',
   '/guides/how-much-should-i-save-each-month/',
+  '/guides/what-happens-if-i-only-pay-the-minimum-on-my-credit-card/',
   '/guides/25-public-dns-servers/',
   '/opportunities/',
   '/opportunities/sources/',

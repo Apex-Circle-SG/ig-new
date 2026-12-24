@@ -132,6 +132,12 @@ export const GUIDES = [
       'A common starting point is the 50/30/20 split — 50% needs, 30% wants, 20% saving and debt payoff on after-tax pay — then adjust the saving share to your own goal and timeline.',
   },
   {
+    href: '/guides/what-happens-if-i-only-pay-the-minimum-on-my-credit-card/',
+    title: 'What happens if I only pay the minimum on my credit card?',
+    summary:
+      'Minimum payments mostly cover that month’s interest, so the balance falls slowly — on a $1,000 balance at 24% APR with a fixed $25 payment, payoff takes 82 months and $1,031.90 of interest.',
+  },
+  {
     href: '/guides/25-public-dns-servers/',
     title: '25 public DNS servers',
     summary:
