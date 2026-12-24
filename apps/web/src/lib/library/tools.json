@@ -5762,10 +5762,10 @@
   },
   {
     "id": "Security-195",
-    "title": "Evilginx3",
+    "title": "Evilginx2",
     "category": "Security",
     "subcategory": "Phishing",
-    "url": "https://github.com/bjones-saasalerts/evilginx3"
+    "url": "https://github.com/kgretzky/evilginx2"
   },
   {
     "id": "Security-196",
