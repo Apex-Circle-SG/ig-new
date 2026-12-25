@@ -143,4 +143,10 @@ export const GUIDES = [
     summary:
       '25 free public DNS resolvers with their primary IPv4 addresses and what each one does — unfiltered, malware blocking, ad filtering, or no logging.',
   },
+  {
+    href: '/guides/rent-vs-buy-which-costs-less/',
+    title: 'Rent vs buy: which costs less?',
+    summary:
+      'Compare the full monthly cost of owning — mortgage, taxes, insurance, maintenance and the deposit’s opportunity cost — with the rent over the same stay length; a lower mortgage payment alone does not mean buying is cheaper.',
+  },
 ];
