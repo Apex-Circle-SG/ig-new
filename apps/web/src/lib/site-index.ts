@@ -81,6 +81,7 @@ const names: Record<string, string> = {
   '/guides/what-happens-if-i-only-pay-the-minimum-on-my-credit-card/':
     'What happens if I only pay the minimum on my credit card?',
   '/guides/25-public-dns-servers/': '25 public DNS servers',
+  '/guides/rent-vs-buy-which-costs-less/': 'Rent vs buy: which costs less?',
   ...Object.fromEntries(FINANCE_TOOLS.map((tool) => [`/tools/${tool.id}/`, tool.title])),
 };
 export function getSiteEntries() {
