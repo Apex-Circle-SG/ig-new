@@ -94,6 +94,7 @@ export const PUBLIC_INDEXABLE_PATHS = [
   '/guides/how-much-should-i-save-each-month/',
   '/guides/what-happens-if-i-only-pay-the-minimum-on-my-credit-card/',
   '/guides/25-public-dns-servers/',
+  '/guides/rent-vs-buy-which-costs-less/',
   '/opportunities/',
   '/opportunities/sources/',
   '/ideas/',
