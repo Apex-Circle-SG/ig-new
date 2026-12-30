@@ -5843,5 +5843,19 @@
     "category": "Security",
     "subcategory": "Protection",
     "url": "https://github.com/SELinuxProject/selinux/"
+  },
+  {
+    "id": "Security-207",
+    "title": "ARTEX",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://github.com/baarai/artex"
+  },
+  {
+    "id": "Security-208",
+    "title": "HexStrike AI",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://github.com/0x4m4/hexstrike-ai"
   }
 ]
