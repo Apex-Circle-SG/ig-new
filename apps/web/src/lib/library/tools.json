@@ -5857,5 +5857,26 @@
     "category": "Security",
     "subcategory": "Pentest",
     "url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "id": "Security-209",
+    "title": "Decepticon",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://github.com/bittersecurity/decepticon"
+  },
+  {
+    "id": "Security-210",
+    "title": "PentAGI",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://pentagi.com/"
+  },
+  {
+    "id": "Security-211",
+    "title": "Shannon",
+    "category": "Security",
+    "subcategory": "Pentest",
+    "url": "https://github.com/KeygraphHQ/shannon"
   }
 ]
